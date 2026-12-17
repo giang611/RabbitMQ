@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+sent_messages.json
+tuition_state.json
+
